@@ -41,6 +41,12 @@ function Hero() {
         </div>
 
         <div className="profile-card">
+          <div className="energy-sphere" aria-hidden="true">
+            <span className="sphere-core"></span>
+            <span className="sphere-ring sphere-ring-one"></span>
+            <span className="sphere-ring sphere-ring-two"></span>
+            <span className="sphere-particles"></span>
+          </div>
           <img src={heroImage} alt="Deepak professional portrait" />
           <div className="profile-note">
             <span>Available for</span>

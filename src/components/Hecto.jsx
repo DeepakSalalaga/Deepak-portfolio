@@ -73,19 +73,19 @@ function Hecto() {
       <style>
         {`
           .hecto-case {
-            --hecto-ink: #0f172a;
-            --hecto-muted: #647084;
-            --hecto-line: #e6eaf2;
-            --hecto-soft: #f7f9fd;
-            --hecto-blue: #3b5bff;
-            --hecto-blue-dark: #233bd4;
-            --hecto-blue-soft: #edf2ff;
-            --hecto-lavender: #f5f1ff;
+            --hecto-ink: #f5e7dc;
+            --hecto-muted: #cebdac;
+            --hecto-line: #443226;
+            --hecto-soft: #1e1e1e;
+            --hecto-blue: #ff5a00;
+            --hecto-blue-dark: #e94b00;
+            --hecto-blue-soft: rgba(255, 90, 0, 0.12);
+            --hecto-lavender: #1e1e1e;
             background:
               radial-gradient(circle at 8% 0%, rgba(59, 91, 255, 0.09), transparent 28%),
               linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px) 0 0 / 44px 44px,
               linear-gradient(0deg, rgba(15, 23, 42, 0.025) 1px, transparent 1px) 0 0 / 44px 44px,
-              #ffffff;
+              #111111;
             color: var(--hecto-ink);
           }
 
@@ -522,6 +522,27 @@ function Hecto() {
             border-color: rgba(59, 91, 255, 0.36);
             transform: translateY(-2px);
           }
+
+          .hecto-case { color: #f5e7dc; background-color: #111111; }
+          .hecto-case p, .hecto-case li { color: #cebdac; }
+          .hecto-case h1, .hecto-case h2, .hecto-case h3, .hecto-case strong { color: #f5e7dc; }
+          .hecto-case [class*="card"], .hecto-case [class*="visual"], .hecto-case [class*="mockup"], .hecto-case [class*="panel"] { border-color: #443226; }
+          .hecto-case .hecto-hero, .hecto-case .hecto-content { background-color: #111111; }
+          .hecto-case .hecto-hero {
+            background: radial-gradient(circle at 82% 16%, rgba(255, 90, 0, .1), transparent 32%), #111111;
+          }
+          .hecto-case .hecto-mockup, .hecto-case .hecto-screen, .hecto-case .hecto-visual,
+          .hecto-case .hecto-card, .hecto-case .hecto-outcome, .hecto-case .hecto-cta {
+            background: #1e1e1e;
+          }
+          .hecto-case .hecto-placeholder, .hecto-case .hecto-ui { background: rgba(255, 90, 0, .1); }
+          .hecto-case .hecto-tags span:first-child, .hecto-case .hecto-step:nth-child(3) {
+            background: #ff5a00; color: #111111;
+          }
+          .hecto-case .hecto-brand-grid article:nth-child(1) .hecto-brand-swatch { background: #443226; }
+          .hecto-case .hecto-brand-grid article:nth-child(2) .hecto-brand-swatch { background: linear-gradient(135deg, #ff5a00, #e94b00); }
+          .hecto-case .hecto-brand-grid article:nth-child(3) .hecto-brand-swatch { background: linear-gradient(90deg, #111111 0 46%, #cebdac 46% 72%, #443226 72%); }
+          .hecto-case .hecto-btn.primary { background: #ff5a00; border-color: #ff5a00; color: #111111; }
 
           @media (max-width: 900px) {
             .hecto-hero-grid,
